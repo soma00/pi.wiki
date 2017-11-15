@@ -1,4 +1,4 @@
-(1)# raspberry vim config# 
+(1)raspberry vim config
 vim ~/.vimrc
  
 set number
