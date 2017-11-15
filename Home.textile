@@ -3,6 +3,8 @@ vim ~/.vimrc
 set number
 syntax on
 set tabstop=4
+hi String ctermfg = green
+hi Number ctermfg = green
 
 (2)/etc/dhcpcd.conf
 interface eth0
