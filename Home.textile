@@ -19,3 +19,6 @@ dtoverlay=pi3-miniuart-bt-overlay
 
 (5)/boot/cmdline.txt
 console=serial0,115200
+
+(6)/etc/apt/sources.list
+http://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/
